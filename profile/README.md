@@ -63,7 +63,7 @@ More projects and tooling will live under this organization as the ecosystem gro
 
 PickleScript has its own package registry, allowing developers to publish and distribute reusable packages.
 
-**Registry:** [https://picklescript.dpdns.org/api/packages](https://picklescript.dpdns.org/packages)
+**Registry:** [https://picklescript.dpdns.org/packages](https://picklescript.dpdns.org/packages)
 
 ## Community
 
